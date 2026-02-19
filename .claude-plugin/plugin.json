@@ -1,0 +1,8 @@
+{
+    "name": "design-critique",
+    "version": "1.0.0",
+    "description": "Get structured design and UX feedback. Critique screens and flows for hierarchy, accessibility, layout, component consistency, and design-system alignment. Run accessibility audits and readability reviews.",
+    "author": {
+        "name": "Darryl Ferdinands"
+    }
+}
